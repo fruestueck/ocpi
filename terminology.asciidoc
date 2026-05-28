@@ -43,7 +43,7 @@ In the EV Charging landscape, different market roles can be identified.
 |PTP   |Payment Terminal Provider. Refers to the party operating the payment terminal management system. This can be the terminal vendor (re/seller) and manufacturer
 |PSP   |Payment Service Provider. Refers to the party providing acquiring services,
 which is typically a bank or institution that accepts and processes electronic payments.
-Merchant can enter into a direct contract with an acquirer or use the services of an intermediary (a payment service provider)
+A merchant can enter into a direct contract with an acquirer or use the services of an intermediary (a payment service provider)
 |===
 
 Some of these roles can be combined in one company. A Platform can provide service for multiple CPOs or eMSPs,
@@ -68,13 +68,13 @@ Examples of platforms:
   Not for this company itself because the company itself is not an eMSP.
 * A Company that operates public Charge Points and also provides eMSP service to EV drivers, running their own software platform. +
   Is seen in OCPI as a Platform that has 2 roles: CPO and eMSP for this company.
-* If one the companies above starts to offer their service to other CPOs and eMSP, it is in OCPI still seen as 1 platform.
+* If one of the companies above starts to offer their service to other CPOs and eMSP, it is in OCPI still seen as 1 platform.
   This platform then provides multiple CPO and eMSP roles.
 * A Roaming Hub is in OCPI terms also a Platform. Other OCPI Platforms can connect to it.
 
 
 [[introduction_typical_roles]]
-==== Typical OCPI implementations per Role
+==== Typical OCPI Implementations per Role
 
 The following table shows the typical modules implemented by the different roles.
 These are not required.
